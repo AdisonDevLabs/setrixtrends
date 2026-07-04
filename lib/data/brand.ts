@@ -21,8 +21,8 @@ export const brand = {
 
   hero: {
     badge: "17.3K Likes on TikTok ⚡",
-    headlineTop: "YOUR DRIP YOUR",
-    headlineHighlight: "CONFIDENCE",
+    headlineTop: "YOUR DRIP",
+    headlineHighlight: "YOUR CONFIDENCE",
     backgroundImage: "/1.png",
     ctaPrimary: "Order on WhatsApp",
     ctaSecondary: "Shop Collection",
